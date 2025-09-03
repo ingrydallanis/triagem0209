@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+</head>
+<body>
+    <div class="container">
+        <h2>Ficha de Triagem Hospitalar</h2>
+        <form action="" method="post">
+            <fieldset>
+                <legend>Dados Pessoais:</legend>
+                <label for="">Nome:</label>
+                <input type="text" name="nome" required>
+
+
+                <label for="">Idade:</label>
+                <input type="number" name="idade"required>
+
+                <label for="">CPF:</label>
+                <input type="text" name="cpf"required>
+
+                <label for="">Sexo:</label>
+                <select name="sexo" id="sexo">
+                    <option value="Masculino">Masculino</option>
+                    <option value="Feminino">Feminino</option>
+                    <option value="Outro">Outro</option>
+                </select>
+                <input type="text" name="sexo">
+
+                <label for="">Data de Nascimento:</label>
+                <input type="date" name="data_nascimento"> <br><br>
+
+                <label for="">Telefone:</label>
+                <input type="text" name="telefone"required> 
+
+                <label for="">Endereço:</label>
+                <input type="text" name="endereco">
+            </fieldset>
+            <fieldset>
+                <legend>Informações Médicas:</legend>
+                <label for="">Sintomas</label>
+                <input type="text" name="sintomas">
+
+                <label for="">Inicio dos Sintomas:</label>
+                <input type="date" name="inicio_dos_sintomas">
+
+                <label for="">Doenças Pré-existentes</label>
+                <input type="text" name="doencas_pre_existentes">
+
+                <label for="">Uso de Medicamento:</label>
+                <input type="text" name="uso_de_medicamento"> <br><br>
+
+                <label for="">Alergia:</label>
+                <input type="text" name="alergia">
+            </fieldset>
+            <fieldset>
+                <legend>Dados Vitais:</legend>
+                <label for="">Pressão Arterial:</label>
+                <input type="text" name="pressao_arterial">
+
+                <label for="">Temperatura(ºC):</label>
+                <input type="text" name="temperatura">
+
+                <label for="">Frequência Cardiaca(bpm):</label>
+                <input type="text" name="frequencia_cardiaca">
+
+                <label for="">Saturação de O²(%):</label>
+                <input type="text" name="saturacao_de_O²">
+            
+            </fieldset>
+            <fieldset>
+                <legend>Observações:</legend>
+                <label for=""></label>
+                <input type="text" name="" size="50">
+            </fieldset>
+            <input type="submit". value="Cadastrar Paciente">
+        </form>
+    </div>
+</body>
+</html>
